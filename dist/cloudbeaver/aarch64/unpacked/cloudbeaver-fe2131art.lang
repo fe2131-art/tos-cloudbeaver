@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the CloudBeaver TOS 7 Docker application.
+# File name MUST be: cloudbeaver.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver 是适用于您的 TerraMaster NAS 的网页版数据库管理工具：可连接 MySQL、PostgreSQL、SQLite 等众多数据库，通过任意浏览器浏览表、执行 SQL 查询和编辑数据。基于 Docker Hub 上的官方 CloudBeaver Docker 镜像打包（Apache License 2.0）。首次运行时，设置向导会创建管理员账号——没有默认密码。默认开启匿名访问，但匿名用户在管理员授权之前看不到任何数据库连接。数据保存在应用的数据文件夹中。"
+
+[zh-hk]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver 是適用於您的 TerraMaster NAS 的網頁版資料庫管理工具：可連接 MySQL、PostgreSQL、SQLite 等眾多資料庫，透過任意瀏覽器瀏覽資料表、執行 SQL 查詢和編輯資料。基於 Docker Hub 上的官方 CloudBeaver Docker 映像打包（Apache License 2.0）。首次執行時，設定精靈會建立管理員帳號——沒有預設密碼。預設開啟匿名存取，但匿名使用者在管理員授權之前看不到任何資料庫連接。資料儲存在應用的資料資料夾中。"
+
+[en-us]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[ko-kr]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver는 TerraMaster NAS용 웹 기반 데이터베이스 관리자입니다. MySQL, PostgreSQL, SQLite 등 다양한 데이터베이스에 연결해 모든 브라우저에서 테이블을 탐색하고, SQL 쿼리를 실행하고, 데이터를 편집할 수 있습니다. Docker Hub의 공식 CloudBeaver Docker 이미지(Apache License 2.0)를 기반으로 패키징되었습니다. 첫 실행 시 설정 마법사가 관리자 계정을 만듭니다. 기본 비밀번호는 없습니다. 익명 접근은 기본적으로 켜져 있지만 관리자가 권한을 부여하기 전에는 어떤 데이터베이스 연결도 볼 수 없습니다. 데이터는 앱의 데이터 폴더에 저장됩니다."
+
+[ja-jp]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver は TerraMaster NAS 向けの Web ベースのデータベース管理ツールです。MySQL、PostgreSQL、SQLite など多数のデータベースに接続し、あらゆるブラウザからテーブルの閲覧、SQL クエリの実行、データの編集ができます。Docker Hub の公式 CloudBeaver Docker イメージ（Apache License 2.0）を基にパッケージ化しました。初回起動時にセットアップウィザードが管理者アカウントを作成します。既定のパスワードはありません。匿名アクセスは既定で有効ですが、管理者が許可するまでデータベース接続は表示されません。データはアプリのデータフォルダに保存されます。"
+
+[de-de]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver ist ein webbasierter Datenbankmanager für Ihr TerraMaster NAS: Verbinden Sie sich mit MySQL, PostgreSQL, SQLite und vielen weiteren Datenbanken, durchsuchen Sie Tabellen, führen Sie SQL-Abfragen aus und bearbeiten Sie Daten von jedem Browser aus. Paketiert aus dem offiziellen CloudBeaver-Docker-Image auf Docker Hub (Apache License 2.0). Beim ersten Start legt der Einrichtungsassistent das Administratorkonto an — es gibt kein Standardpasswort. Anonymer Zugriff ist standardmäßig aktiviert, kann aber keine Datenbankverbindung sehen, bis der Administrator Zugriff gewährt. Die Daten liegen im Datenordner der App."
+
+[fr-fr]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver est un gestionnaire de bases de données Web pour votre NAS TerraMaster : connectez-vous à MySQL, PostgreSQL, SQLite et bien d'autres bases de données, parcourez les tables, exécutez des requêtes SQL et modifiez les données depuis n'importe quel navigateur. Package créé à partir de l'image Docker officielle CloudBeaver sur Docker Hub (Apache License 2.0). Au premier lancement, l'assistant de configuration crée le compte administrateur — il n'y a pas de mot de passe par défaut. L'accès anonyme est activé par défaut mais ne peut voir aucune connexion de base de données tant que l'administrateur n'a pas accordé l'accès. Les données sont stockées dans le dossier de données de l'application."
+
+[it-it]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver è un gestore di database basato sul Web per il tuo NAS TerraMaster: connettiti a MySQL, PostgreSQL, SQLite e molti altri database, sfoglia le tabelle, esegui query SQL e modifica i dati da qualsiasi browser. Pacchetto basato sull'immagine Docker ufficiale di CloudBeaver su Docker Hub (Apache License 2.0). Al primo avvio, la procedura guidata crea l'account amministratore — non esiste una password predefinita. L'accesso anonimo è attivo per impostazione predefinita ma non può vedere alcuna connessione al database finché l'amministratore non concede l'accesso. I dati sono salvati nella cartella dati dell'app."
+
+[es-es]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver es un administrador de bases de datos web para tu NAS TerraMaster: conéctate a MySQL, PostgreSQL, SQLite y muchas otras bases de datos, explora tablas, ejecuta consultas SQL y edita datos desde cualquier navegador. Empaquetado desde la imagen oficial de CloudBeaver en Docker Hub (Apache License 2.0). En el primer inicio, el asistente de configuración crea la cuenta de administrador — no hay contraseña predeterminada. El acceso anónimo está activado por defecto, pero no puede ver ninguna conexión de base de datos hasta que el administrador conceda acceso. Los datos se guardan en la carpeta de datos de la aplicación."
+
+[hu-hu]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "A CloudBeaver webalapú adatbázis-kezelő a TerraMaster NAS eszközéhez: csatlakozzon MySQL, PostgreSQL, SQLite és sok más adatbázishoz, böngésszen táblákat, futtasson SQL-lekérdezéseket és szerkesszen adatokat bármely böngészőből. A Docker Hub hivatalos CloudBeaver Docker-képe (Apache License 2.0) alapján csomagolva. Az első indításkor a beállító varázsló létrehozza a rendszergazdai fiókot — nincs alapértelmezett jelszó. A névtelen hozzáférés alapértelmezés szerint be van kapcsolva, de nem lát adatbázis-kapcsolatot, amíg a rendszergazda hozzáférést nem ad. Az adatok az alkalmazás adatmappájában tárolódnak."
+
+[pl-pl]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver to internetowy menedżer baz danych dla Twojego NAS TerraMaster: łącz się z MySQL, PostgreSQL, SQLite i wieloma innymi bazami danych, przeglądaj tabele, wykonuj zapytania SQL i edytuj dane z dowolnej przeglądarki. Spakietowany z oficjalnego obrazu CloudBeaver w Docker Hub (Apache License 2.0). Przy pierwszym uruchomieniu kreator konfiguracji tworzy konto administratora — nie ma domyślnego hasła. Dostęp anonimowy jest domyślnie włączony, ale nie widzi żadnego połączenia z bazą danych, dopóki administrator nie przyzna dostępu. Dane są przechowywane w folderze danych aplikacji."
+
+[tr-tr]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver, TerraMaster NAS'ınız için web tabanlı bir veritabanı yöneticisidir: MySQL, PostgreSQL, SQLite ve daha birçok veritabanına bağlanın, tablolara göz atın, SQL sorguları çalıştırın ve verileri herhangi bir tarayıcıdan düzenleyin. Docker Hub'daki resmi CloudBeaver Docker görüntüsünden (Apache License 2.0) paketlenmiştir. İlk çalıştırmada kurulum sihirbazı yönetici hesabını oluşturur — varsayılan parola yoktur. Anonim erişim varsayılan olarak açıktır ancak yönetici erişim verene kadar hiçbir veritabanı bağlantısını göremez. Veriler uygulamanın veri klasöründe saklanır."
+
+[ru-ru]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver — это веб-менеджер баз данных для вашего NAS TerraMaster: подключайтесь к MySQL, PostgreSQL, SQLite и многим другим базам данных, просматривайте таблицы, выполняйте SQL-запросы и редактируйте данные из любого браузера. Собран из официального Docker-образа CloudBeaver на Docker Hub (Apache License 2.0). При первом запуске мастер настройки создаёт учётную запись администратора — пароля по умолчанию нет. Анонимный доступ включён по умолчанию, но не видит ни одного подключения к базе данных, пока администратор не предоставит доступ. Данные хранятся в папке данных приложения."
+
+[pt-pt]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "O CloudBeaver é um gestor de bases de dados Web para o seu NAS TerraMaster: ligue-se a MySQL, PostgreSQL, SQLite e muitas outras bases de dados, explore tabelas, execute consultas SQL e edite dados a partir de qualquer navegador. Empacotado a partir da imagem Docker oficial do CloudBeaver no Docker Hub (Apache License 2.0). Na primeira execução, o assistente de configuração cria a conta de administrador — não existe palavra-passe predefinida. O acesso anónimo está ativado por predefinição, mas não consegue ver nenhuma ligação à base de dados até o administrador conceder acesso. Os dados são guardados na pasta de dados da aplicação."
+
+[cs-cz]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[da-dk]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[nl-nl]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[nb-no]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[sv-se]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[el-gr]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[ro-ro]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[th-th]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[vi-vn]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[id-id]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[ar-sa]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."
+
+[he-il]
+name = "CloudBeaver"
+auth = "fe2131-art"
+descript = "CloudBeaver is a web-based database manager for your TerraMaster NAS: connect to MySQL, PostgreSQL, SQLite and many other databases, browse tables, run SQL queries and edit data from any browser. Packaged from the official CloudBeaver Docker image on Docker Hub (Apache License 2.0). On first run, the setup wizard creates the administrator account — there is no default password. Anonymous access is on by default but cannot see any database connection until the administrator grants access. Data is stored in the app's data folder."

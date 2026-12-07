@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#1d4e89"/>
+  <!-- Original database-cylinder-over-dam motif (drawn for this package; not the upstream logo) -->
+  <path d="M256 108 c-84 0 -132 20 -132 44 v196 c0 24 48 44 132 44 s132 -20 132 -44 v-196 c0 -24 -48 -44 -132 -44 Z" fill="#eaf2fb"/>
+  <ellipse cx="256" cy="152" rx="132" ry="44" fill="#ffffff"/>
+  <ellipse cx="256" cy="152" rx="104" ry="30" fill="#7fb3e8"/>
+  <path d="M124 196 c28 16 72 26 132 26 s104 -10 132 -26 v44 c-28 16 -72 26 -132 26 s-104 -10 -132 -26 Z" fill="#c9dff5"/>
+  <path d="M124 268 c28 16 72 26 132 26 s104 -10 132 -26 v44 c-28 16 -72 26 -132 26 s-104 -10 -132 -26 Z" fill="#9cc3ee"/>
+  <rect x="108" y="368" width="296" height="22" rx="11" fill="#f4a259"/>
+  <rect x="132" y="398" width="248" height="22" rx="11" fill="#e07b39"/>
+</svg>

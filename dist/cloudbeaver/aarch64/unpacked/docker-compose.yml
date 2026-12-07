@@ -1,0 +1,57 @@
+version: "3.8"
+
+services:
+  cloudbeaver-fe2131art:
+    image: dbeaver/cloudbeaver:26.3.0
+    container_name: cloudbeaver-fe2131art
+    restart: unless-stopped
+    volumes:
+      # /opt/cloudbeaver/workspace is the server workspace: the
+      # embedded H2 management database (workspace/.data/cb.h2v2.dat),
+      # user accounts, saved database connections
+      # (workspace/GlobalConfiguration/.dbeaver/data-sources.json)
+      # and server metadata all live here. Mounting the TOS data
+      # folder keeps everything across restarts and upgrades. An
+      # empty folder is safe: run-cloudbeaver-server.sh creates
+      # workspace/.metadata and copies the initial data-sources
+      # config on first boot (verified live, see the research
+      # file). The server logs stay inside the container
+      # (/opt/cloudbeaver/logs, not mounted); only the workspace
+      # is state that must survive.
+      - /Volume1/DockerAppData/cloudbeaver-fe2131art/data:/opt/cloudbeaver/workspace
+    # Web UI only (the image listens on 8978 by default,
+    # CLOUDBEAVER_WEB_SERVER_PORT). No other port is published
+    # (the single-port policy, same as the other apps).
+    ports:
+      - "18109:8978"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image drops privileges itself (same
+    # reasoning as Adminer #28). Its entrypoint
+    # ./launch-product.sh runs as root, chowns the workspace to
+    # the built-in dbeaver user (uid/gid 8978, created by the
+    # Dockerfile) and execs the server via su dbeaver. Setting
+    # user: 1000:1000 would bypass that path and run the server
+    # as the wrong user, so the package leaves the image's own
+    # privilege drop alone.
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config, and the image
+      # is Ubuntu 24.04 + Temurin JDK with no curl, wget, python3
+      # or nc — only bash and java — so the probe is a bash
+      # /dev/tcp request using only tools the image itself
+      # provides (the Qdrant #19 pattern). The probe hits the
+      # server's own status servlet: GET /status answers 200
+      # with {"health":"ok", ...} once Jetty is up, before any
+      # login or first-run setup (verified live, see the research
+      # file). start_period is 60s; the server listens ~4s after
+      # start on a first boot.
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8978; printf 'GET /status HTTP/1.0\\r\\n\\r\\n' >&3; grep -q '\"health\":\"ok\"' <&3"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18109
+    protocol: http

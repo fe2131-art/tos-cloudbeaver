@@ -4,36 +4,36 @@ services:
   __APP_ID__:
     image: dbeaver/cloudbeaver:26.3.0
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # /opt/cloudbeaver/workspace is the server workspace: the
+    # embedded H2 management database (workspace/.data/cb.h2v2.dat),
+    # user accounts, saved database connections
+    # (workspace/GlobalConfiguration/.dbeaver/data-sources.json)
+    # and server metadata all live here. Mounting the TOS data
+    # folder keeps everything across restarts and upgrades. An
+    # empty folder is safe: run-cloudbeaver-server.sh creates
+    # workspace/.metadata and copies the initial data-sources
+    # config on first boot (verified live, see the research
+    # file). The server logs stay inside the container
+    # (/opt/cloudbeaver/logs, not mounted); only the workspace
+    # is state that must survive.
     volumes:
-      # /opt/cloudbeaver/workspace is the server workspace: the
-      # embedded H2 management database (workspace/.data/cb.h2v2.dat),
-      # user accounts, saved database connections
-      # (workspace/GlobalConfiguration/.dbeaver/data-sources.json)
-      # and server metadata all live here. Mounting the TOS data
-      # folder keeps everything across restarts and upgrades. An
-      # empty folder is safe: run-cloudbeaver-server.sh creates
-      # workspace/.metadata and copies the initial data-sources
-      # config on first boot (verified live, see the research
-      # file). The server logs stay inside the container
-      # (/opt/cloudbeaver/logs, not mounted); only the workspace
-      # is state that must survive.
       - /Volume1/DockerAppData/__APP_ID__/data:/opt/cloudbeaver/workspace
     # Web UI only (the image listens on 8978 by default,
     # CLOUDBEAVER_WEB_SERVER_PORT). No other port is published
     # (the single-port policy, same as the other apps).
     ports:
       - "18109:8978"
+    # V1 remediation 2026-12-14, corrected 2026-12-15: user:
+    # 1000:1000 is set explicitly (previously no user field).
+    # Upstream launch-product.sh has an explicit non-root branch
+    # that skips chown/su and execs the server directly, so the
+    # server runs as 1000:1000 (verified against upstream source;
+    # the earlier note about a root chown/su path was wrong).
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image drops privileges itself (same
-    # reasoning as Adminer #28). Its entrypoint
-    # ./launch-product.sh runs as root, chowns the workspace to
-    # the built-in dbeaver user (uid/gid 8978, created by the
-    # Dockerfile) and execs the server via su dbeaver. Setting
-    # user: 1000:1000 would bypass that path and run the server
-    # as the wrong user, so the package leaves the image's own
-    # privilege drop alone.
     healthcheck:
       # No built-in HEALTHCHECK in the image config, and the image
       # is Ubuntu 24.04 + Temurin JDK with no curl, wget, python3
